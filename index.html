@@ -14,6 +14,10 @@
     <div>
       <a href="#add">Pievienot</a>
       <a href="#tasks">Saraksts</a>
+      <!-- tuksas saites, smukumam -->
+      <a href="#">Kalendārs</a>
+      <a href="#">Iestatījumi</a>
+      <a href="#">Ieiet</a>
     </div>
   </nav>
 
@@ -28,19 +32,35 @@
       <label for="date">Termiņš</label>
       <input type="date" id="date">
 
-      <!-- te izlec bāriens, ja kaut kas nav ok -->
+      <!-- te izlec bariens, ja kaut kas nav ok -->
       <p id="error" role="alert"></p>
 
       <button type="submit">Pievienot uzdevumu</button>
     </form>
 
     <p id="counter"></p>
-    <!-- sākumā tukšs, js pats piemetīs -->
+    <!-- sakuma tukss, js pats piemetis -->
+    <!-- mekletajs, lai nav jarokas ar acim -->
+    <input type="search" id="search" placeholder="Meklēt uzdevumos" aria-label="Meklēt uzdevumos">
     <ul id="tasks"></ul>
+    <p id="nothing" hidden>Nekas netika atrasts</p>
   </main>
 
   <!-- futeris, klasika -->
-  <footer>Uzdevumu saraksts, 2026</footer>
+  <footer>
+    <!-- te ari butaforija, nekur neved -->
+    <a href="#">Par mums</a>
+    <a href="#">Kontakti</a>
+    <a href="#">Palīdzība</a>
+    <a href="#">Privātums</a>
+    <!-- dropdowns, izvelies ko gribi, nekas nenotiks -->
+    <select aria-label="Valoda">
+      <option>Latviešu</option>
+      <option>English</option>
+      <option>Русский</option>
+    </select>
+    <p>Uzdevumu saraksts, 2026</p>
+  </footer>
 
   <script src="script.js"></script>
 </body>
