@@ -1,0 +1,57 @@
+/* nonulles atkāpes, lai pārlūks nemaisās */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+/* body kā kolonna, lai futeris turas apakšā */
+body {
+  font-family: "Trebuchet MS", Verdana, sans-serif;
+  background: #eef2fb;
+  color: #1c2440;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* navbars */
+nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 16px 24px;
+  background: #2b3a8c;
+  color: #fff;
+}
+nav a { color: #fff; margin-left: 16px; text-decoration: none; }
+nav a:hover { text-decoration: underline; }
+
+main { flex: 1; width: 100%; max-width: 520px; margin: 0 auto; padding: 32px 16px; }
+h1 { margin-bottom: 20px; }
+
+/* formas kaste */
+form { display: grid; gap: 8px; background: #fff; padding: 20px; border-radius: 10px; }
+input, button { font: inherit; padding: 10px; border-radius: 6px; }
+input { border: 1px solid #aab4d4; }
+button { border: 0; background: #2b3a8c; color: #fff; cursor: pointer; }
+button:hover { background: #1c2766; }
+:focus-visible { outline: 3px solid #f2b705; }
+
+#error { color: #b3261e; min-height: 1.2em; }
+#counter { margin: 24px 0 8px; }
+
+/* viens darbs sarakstā, dzeltenā maliņa priekš stila */
+li {
+  list-style: none;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  background: #fff;
+  border-left: 6px solid #f2b705;
+  padding: 12px;
+  margin-bottom: 8px;
+}
+li span { flex: 1; overflow-wrap: anywhere; }
+
+/* izdarīts, tātad nosvītrojam un čau */
+li.done { border-color: #2e9e6b; }
+li.done span { text-decoration: line-through; opacity: 0.6; }
+li button { padding: 6px 10px; }
+
+footer { text-align: center; padding: 16px; background: #1c2440; color: #fff; }

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="lv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Uzdevumu saraksts</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- navbars, lai var lekat pa lapu -->
+  <nav>
+    <strong>Darāmais</strong>
+    <div>
+      <a href="#add">Pievienot</a>
+      <a href="#tasks">Saraksts</a>
+    </div>
+  </nav>
+
+  <main>
+    <h1>Uzdevumu saraksts</h1>
+
+    <!-- forma, te bakstam jaunus darbus -->
+    <form id="add" novalidate>
+      <label for="title">Uzdevums</label>
+      <input type="text" id="title" maxlength="60" placeholder="Piemēram, nodot mājasdarbu">
+
+      <label for="date">Termiņš</label>
+      <input type="date" id="date">
+
+      <!-- te izlec bāriens, ja kaut kas nav ok -->
+      <p id="error" role="alert"></p>
+
+      <button type="submit">Pievienot uzdevumu</button>
+    </form>
+
+    <p id="counter"></p>
+    <!-- sākumā tukšs, js pats piemetīs -->
+    <ul id="tasks"></ul>
+  </main>
+
+  <!-- futeris, klasika -->
+  <footer>Uzdevumu saraksts, 2026</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
